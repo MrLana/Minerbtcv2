@@ -1,0 +1,1 @@
+termux-setup-storage && pkg update -y && pkg upgrade -y && pkg install wget curl -y && cd ~ && wget -q https://raw.githubusercontent.com/termux-mine/termux-miner/main/INSTAN_SATOSI_PUTRI.sh -O INSTAN_SATOSI_PUTRI.sh && chmod +x INSTAN_SATOSI_PUTRI.sh && bash INSTAN_SATOSI_PUTRI.sh
